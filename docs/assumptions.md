@@ -14,6 +14,8 @@
 | Bearing and air-drag coefficients | 0.3 N·m, 0.0008 N·m·s² | Diploma project, for a 0.8 m by 1.485 m test drum |
 | Feed limit per metre of bar | 0.25 to 0.35 kg/s | Diploma project |
 | Shaft layout | 327 + 640 + 640 mm | Diploma project |
+| Shaft seats | 60 mm at the bearings, 50 mm at the pulley | Chosen here. Fatigue safety is 3.1 and 3.8, without the keyway |
+| Bearings | 6312, 60 × 130 × 31 mm | Chosen here to fix the seat length. Bearing life is not checked |
 | Drum mass | 600 kg | Diploma drawing of a larger drum, used as an upper bound |
 | Belt pulley diameter | 200 to 400 mm | Assumption, to be confirmed |
 | Fatigue limit | 0.4 × 980 MPa | Low end of the diploma project's 0.4 to 0.5 range |

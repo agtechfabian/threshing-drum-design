@@ -15,3 +15,4 @@ The graded diploma project is unchanged. This recalculated version corrects thes
 | Shaft diameter | 74 mm calculated, 36 mm on the drawing | 74 mm | A 36 mm shaft fails the fatigue check |
 | Economic payback | Included | Removed | It relied on yield gains that were not measured |
 | Gripper concept | No source given | Credited to RU 2371904 C2 | Correct attribution |
+| Drawings | KOMPAS-3D sheets based on existing templates | New assembly and shaft sheets | The old sheets showed the previous sizes |

@@ -30,6 +30,15 @@ The gripper concept is not mine. It is described in Russian patent [RU 2371904 C
 
 The diameter and length match the published [Vector 410 data](https://en.rostselmash.com/products/combine/vector-410-425/), and the speed is inside its 335 to 1,050 rpm range.
 
+## Drawings
+
+![Assembly drawing](drawings/assembly-2026-27.png)
+
+- Assembly: [PDF](drawings/assembly-2026-27.pdf), [DXF](drawings/assembly-2026-27.dxf)
+- Shaft: [PDF](drawings/shaft-2026-27.pdf), [DXF](drawings/shaft-2026-27.dxf)
+
+The sheets are generated from the same numbers as the calculation. They are layout drawings, not manufacturing drawings: tolerances, surface finish and the disk connections are not specified.
+
 ## Limits of the design
 
 - **High yields:** the crop feed per metre of rasp bar is 0.34 kg/s at 15 c/ha, inside the textbook limit of 0.25 to 0.35. It reaches 0.45 at 20 c/ha and 0.90 at 40 c/ha, so heavy crops need testing or more bars.
@@ -48,6 +57,13 @@ python -m pip install pytest
 python -m pytest
 ```
 
+To draw the sheets again:
+
+```
+python -m pip install ezdxf matplotlib pymupdf
+python drawings/make_drawings.py
+```
+
 ## Files
 
 - `design.py`: all calculations
@@ -55,9 +71,9 @@ python -m pytest
 - `sketch.py`: draws the layout sketch
 - `docs/assumptions.md`: where each input comes from
 - `docs/changes.md`: what changed from the 2026 diploma project
-- `drawings/`: layout sketch
+- `drawings/`: layout sketch, assembly and shaft sheets, and the script that draws them
 
-The recalculation and its scripts were prepared with the help of an AI assistant (Claude).
+The recalculation, scripts and drawings were prepared with the help of an AI assistant (Claude).
 
 ## Author
 
